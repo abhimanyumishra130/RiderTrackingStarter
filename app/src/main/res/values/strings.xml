@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Rider Tracking</string>
+    <string name="screen_title">Rider tracking</string>
+    <string name="rider_status">Rider: %1$s</string>
+    <string name="trip_status">Trip: %1$s</string>
+    <string name="trip_not_started">Not started</string>
+    <string name="trip_active">Active</string>
+    <string name="trip_completed">Completed</string>
+    <string name="location_label">Latest location</string>
+    <string name="location_placeholder">Not available</string>
+    <string name="coordinates">%1$.4f, %2$.4f</string>
+    <string name="captured_at">Captured: %1$s</string>
+    <string name="sync_title">Event sync</string>
+    <string name="pending_events">Pending events: %1$d</string>
+    <string name="error_label">Latest sync error</string>
+    <string name="error_placeholder">None</string>
+    <string name="go_online">Go online</string>
+    <string name="go_offline">Go offline</string>
+    <string name="start_trip">Start trip</string>
+    <string name="complete_trip">Complete trip</string>
+    <string name="retry_pending">Retry pending events</string>
+</resources>

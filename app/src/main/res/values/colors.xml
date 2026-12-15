@@ -1,0 +1,11 @@
+<resources>
+    <color name="seed">#245FA8</color>
+    <color name="on_seed">#FFFFFF</color>
+    <color name="screen_background">#F7F8FA</color>
+    <color name="status_surface">#FFFFFF</color>
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#62666D</color>
+    <color name="outline">#DDE1E7</color>
+    <color name="offline_background">#FCE8E6</color>
+    <color name="offline_text">#9E2A2A</color>
+</resources>
